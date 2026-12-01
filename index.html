@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aniversário da Júlia</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="hibiscus" viewBox="0 0 100 100">
+      <g fill="#F2569A" stroke="#C92C79" stroke-width="1.5">
+        <ellipse cx="50" cy="26" rx="15" ry="25"/>
+        <ellipse cx="50" cy="26" rx="15" ry="25" transform="rotate(72 50 50)"/>
+        <ellipse cx="50" cy="26" rx="15" ry="25" transform="rotate(144 50 50)"/>
+        <ellipse cx="50" cy="26" rx="15" ry="25" transform="rotate(216 50 50)"/>
+        <ellipse cx="50" cy="26" rx="15" ry="25" transform="rotate(288 50 50)"/>
+      </g>
+      <circle cx="50" cy="50" r="12" fill="#C92C79"/>
+      <path d="M50 50 L66 24" stroke="#FFD166" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="66" cy="24" r="4" fill="#FFD166"/>
+    </symbol>
+    <symbol id="leaf" viewBox="0 0 100 50">
+      <path d="M2 25 C 25 -2, 70 -2, 98 25 C 70 52, 25 52, 2 25 Z" fill="#3FB58A"/>
+      <path d="M6 25 H 90" stroke="#2A8F69" stroke-width="2" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="star" viewBox="0 0 24 24">
+      <path d="M12 1.5 L14.9 8.6 L22.5 9.2 L16.7 14.1 L18.5 21.6 L12 17.6 L5.5 21.6 L7.3 14.1 L1.5 9.2 L9.1 8.6 Z" fill="currentColor"/>
+    </symbol>
+  </defs>
+</svg>
+
+<header class="hero">
+  <svg class="deco leaf-a" viewBox="0 0 100 50" aria-hidden="true"><use href="#leaf"/></svg>
+  <svg class="deco leaf-b" viewBox="0 0 100 50" aria-hidden="true"><use href="#leaf"/></svg>
+  <svg class="deco flower-a" viewBox="0 0 100 100" aria-hidden="true"><use href="#hibiscus"/></svg>
+  <svg class="deco flower-b" viewBox="0 0 100 100" aria-hidden="true"><use href="#hibiscus"/></svg>
+  <svg class="deco flower-c" viewBox="0 0 100 100" aria-hidden="true"><use href="#hibiscus"/></svg>
+  <svg class="deco star s1" viewBox="0 0 24 24" aria-hidden="true"><use href="#star"/></svg>
+  <svg class="deco star s2" viewBox="0 0 24 24" aria-hidden="true"><use href="#star"/></svg>
+  <svg class="deco star s3" viewBox="0 0 24 24" aria-hidden="true"><use href="#star"/></svg>
+  <svg class="deco star s4" viewBox="0 0 24 24" aria-hidden="true"><use href="#star"/></svg>
+
+  <div class="wrap">
+    <span class="eyebrow">Convite de aniversário</span>
+    <h1>Júlia</h1>
+    <div class="age" aria-label="2 aninhos"><b>2</b><span>aninhos</span></div>
+    <p class="lead">Venha comemorar esse dia especial comigo!</p>
+    <div class="when"><span>Domingo</span><b>21 de fevereiro de 2027</b></div>
+    <a class="cta pink" href="#confirmar">Confirmar presença</a>
+  </div>
+
+  <svg class="waves" viewBox="0 0 1200 80" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 40 C 150 90, 300 -10, 450 38 S 750 90, 900 38 S 1100 0, 1200 40 V80 H0 Z" fill="#8FD3F4" opacity="0.55"/>
+    <path d="M0 55 C 200 10, 350 90, 600 52 S 1000 10, 1200 55 V80 H0 Z" fill="#FFFAFC"/>
+  </svg>
+</header>
+
+<main>
+  <div class="wrap">
+    <section aria-labelledby="t-recado">
+      <h2 id="t-recado" class="kicker">Um recado da Júlia</h2>
+      <div class="letter">
+        <p class="hi">Oi, pessoal! 💗</p>
+        <p>Meu aniversário de 2 aninhos está chegando e quero comemorar esse dia tão especial ao lado de pessoas queridas!</p>
+        <p>Preparei tudo com muito carinho para vivermos uma tarde cheia de alegria, diversão e momentos especiais. 🥹🎂</p>
+        <p>Estou passando para compartilhar meu convite e espero muito que vocês possam estar comigo nesse dia!</p>
+        <p>Não esqueçam de confirmar a presença até o dia 31/01.</p>
+        <p class="sign">Com carinho,<br>Julia! 💙</p>
+      </div>
+    </section>
+  </div>
+
+  <div class="wrap">
+    <section aria-labelledby="t-local">
+      <h2 id="t-local" class="kicker">Onde vai ser</h2>
+      <div class="place">
+        <h3>Recanto Benan</h3>
+        <p class="date-line">Domingo, 21/02/2027</p>
+        <address id="endereco">R. Antonia Thomaz Ferreira, 110 - Jardim São Paulo II, Sarandi - PR, 87114-483</address>
+        <div class="actions">
+          <a class="cta" id="mapa" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Recanto%20Benan%2C%20R.%20Antonia%20Thomaz%20Ferreira%2C%20110%2C%20Sarandi%20PR">Abrir no mapa</a>
+          <button class="cta ghost" type="button" id="copiar-endereco">Copiar endereço</button>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div class="wrap">
+    <section aria-labelledby="t-presentes">
+      <h2 id="t-presentes" class="section-title">Sugestões de presentes para a Julia 🤍</h2>
+      <ul class="gifts">
+        <li><span class="ico" aria-hidden="true">👗</span><span class="what"><small>Roupas</small><strong>Tamanho 4</strong></span></li>
+        <li><span class="ico" aria-hidden="true">👟</span><span class="what"><small>Calçados</small><strong>Número 25</strong></span></li>
+        <li><span class="ico" aria-hidden="true">🧩</span><span class="what"><small>Brinquedos</small><strong>Montessori e educativos</strong></span></li>
+      </ul>
+      <p class="closing">O mais importante é ter vocês compartilhando esse momento especial conosco! ❤️</p>
+    </section>
+  </div>
+
+  <div class="wrap">
+    <section class="rsvp" id="confirmar" aria-labelledby="t-rsvp">
+      <div>
+        <h2 id="t-rsvp" class="section-title">Confirme sua presença</h2>
+        <p style="margin-top:0.4rem;color:var(--muted)">Confirme até o dia 31/01. Preencha abaixo e envie sua confirmação pelo WhatsApp.</p>
+      </div>
+
+      <form id="rsvp-form" novalidate>
+        <div class="field">
+          <label for="nome">Seu nome</label>
+          <input type="text" id="nome" name="nome" autocomplete="name" placeholder="Ex.: Maria Silva" maxlength="80">
+        </div>
+
+        <fieldset>
+          <legend class="legend">Você vai?</legend>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="vai" value="sim" checked><span>Vou com alegria 🎉</span></label>
+            <label class="choice"><input type="radio" name="vai" value="nao"><span>Não poderei ir</span></label>
+          </div>
+        </fieldset>
+
+        <div class="counts" id="contagem">
+          <div class="field">
+            <label for="adultos">Adultos</label>
+            <input type="number" id="adultos" name="adultos" min="0" max="20" value="1" inputmode="numeric">
+          </div>
+          <div class="field">
+            <label for="criancas">Crianças</label>
+            <input type="number" id="criancas" name="criancas" min="0" max="20" value="0" inputmode="numeric">
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="recado">Recado para a Júlia (opcional)</label>
+          <textarea id="recado" name="recado" maxlength="300" placeholder="Escreva um carinho..."></textarea>
+        </div>
+
+        <p class="error" id="erro" role="alert"></p>
+        <button class="cta pink" type="submit">Preparar minha confirmação</button>
+      </form>
+
+      <div class="done" id="pronto" hidden>
+        <h3>Quase lá! 💗</h3>
+        <p>Sua confirmação está pronta. Toque em enviar para mandar pelo WhatsApp. Ela só chega até nós depois que você enviar a mensagem.</p>
+        <textarea id="mensagem" readonly aria-label="Mensagem de confirmação"></textarea>
+        <div class="actions">
+          <a class="cta" id="whats" target="_blank" rel="noopener" href="https://wa.me/">Enviar pelo WhatsApp</a>
+          <button class="cta ghost" type="button" id="copiar-msg">Copiar mensagem</button>
+          <button class="cta ghost" type="button" id="voltar">Editar</button>
+        </div>
+        <p class="note" id="aviso-copia" aria-live="polite"></p>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer>Júlia · 2 aninhos 💗</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
